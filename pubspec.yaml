@@ -1,0 +1,65 @@
+name: offline_post
+description: "A production-ready, offline-first Flutter application."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter_skill: ^0.2.6
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.1.1
+  bloc_concurrency: ^0.3.0
+  equatable: ^2.0.7
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Networking
+  dio: ^5.9.2
+  retrofit: ^4.9.2
+
+  # Caching / Offline
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
+
+  # Data Parsing
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # DI
+  get_it: ^8.0.2
+
+  # UI/UX
+  shimmer: ^3.0.0
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+
+  # Connectivity
+  connectivity_plus: ^7.0.0
+  rxdart: ^0.28.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Code Generation
+  build_runner: ^2.4.14
+  freezed: ^3.1.0
+  json_serializable: ^6.13.1
+  retrofit_generator: ^10.2.3
+
+  # Testing
+  mocktail: ^1.0.4
+  bloc_test: ^10.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - google_fonts/
